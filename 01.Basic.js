@@ -13,16 +13,15 @@ console.log("Sum of the natural numbers up to ", sum(5));
 
 function reverse(n){
   let sum = 0;
-  while(n>0)
-  {
+  while(n>0){
     let last = n%10;
     sum = sum *10 + last;
     n = Math.floor(n/10);
   }
   return sum;
 }
-
 console.log(reverse(431));
+
 
 // Sum of Digits :-
 
