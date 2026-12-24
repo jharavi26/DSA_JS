@@ -26,9 +26,9 @@ console.log(Selection([11,7,45,31,26]))
 
 function bubble(arr){
   let n = arr.length
-  for(let i =0 ; i<n-1 ; i++)
+  for(let i =0 ; i<n-1 ; i++)                 // until n-1 because the last element will already be in place after n-1 iterations
   {
-    for( let j =0 ; j<n-i-1 ; j++)
+    for( let j =0 ; j<n-i-1 ; j++)        // Last elements are already sorted, so we can skip them in the inner loop (4-3-1 = 0)
     {
       if(arr[j] > arr[j+1])
       {
