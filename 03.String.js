@@ -10,6 +10,18 @@ function reversedString(str){
 }
 console.log(reversedString("Art"))   //tra
 
+//  Using Array Method
+
+function test(str){
+    n = str.length;
+    for(let i=0; i<n/2; i++){
+        [str[i], str[n-1-i]] = [str[n-1-i], str[i]];
+    }
+    return str;  
+}
+
+console.log(test(["r", "v" , "i", "a", "r", "t"]))
+
 //using Recursion 
 function reverseString(str) {
   if (str === '') {

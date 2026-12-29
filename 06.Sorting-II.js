@@ -19,7 +19,10 @@ function QuickSort(arr){
     }
 
   }
-  return [...QuickSort(left), pivot, ...QuickSort(right)];
+  return [...QuickSort(left), pivot, ...QuickSort(right)];         
+  
+  // Recursion is used to sort the left and right sub-arrays, and the final sorted array is constructed by combining the sorted left sub-array, the pivot, and the sorted right sub-array.
+  
 }
 const array = [90,78,65,98,134];
 console.log(QuickSort(array));

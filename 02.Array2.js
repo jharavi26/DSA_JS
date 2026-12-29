@@ -131,6 +131,23 @@ console.log(sumofZero([1,3,4-7]));
 
 //Buy & Sell :-It involves finding the maximum profit you can achieve from buying and selling a stock given its price over a series of days.
 
+// Brute Force Approach 
+
+function test(arr){
+    let maxProfit = 0;
+    let n = arr.length;
+    for(let i =0 ; i<n; i++){
+        for(let j = i+1; j<n; j++){
+           let profit = arr[j]-arr[i];
+            maxProfit = Math.max(maxProfit, profit)
+        }
+    } return maxProfit;
+}
+
+console.log(test([7, 1, 5, 3, 6, 32]));
+
+//Optimized Approach
+
 function BestTime(prices){
 let MinPrice = Infinity;
 let MaxProfit = 0;
