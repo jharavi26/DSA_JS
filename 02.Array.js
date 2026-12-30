@@ -173,6 +173,24 @@ console.log(Value([11,22,33,11,33,22,55,44]))
   
   console.log(Zero([1,0,2,0,3,0,4,0,6,9]));
 
+  // Alternate Approach
+
+  function test(arr){
+    let x = 0;
+    for(let i = 0; i<arr.length; i++){
+        if(arr[i] !== 0){
+            arr[x] = arr[i];
+            x++;
+        }
+    }
+        for(let i=x; i<arr.length; x++){
+            arr[i] = 0;
+        }
+    return arr;
+}
+
+console.log(test([1,0,2,0,3,0,5,0,0,6,31]))
+
   //Left Rotate an Array by One Position
 
   function Zero(arr){
