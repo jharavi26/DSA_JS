@@ -97,25 +97,30 @@ console.log(Palindrome("Madam"))
 
 //Fibonnachi Number :- 
 
-function fibonacci(num) {
-    let num1 = 0;
-    let num2 = 1;
-    let sum;
-    if (num === 1) {
-        return num1;
-    } else if (num === 2) {
-        return num2;
-    } else {
-        for (let i = 3; i <= num; i++) {
-            sum = num1 + num2;
-            num1 = num2;
-            num2 = sum;
-        }
-        return num2;
-    }
+
+function test(n){
+    if(n<=1) return n;
+    let n1 = 0;
+    let n2 = 1;
+    let sum = 0;
+    for(let i=2 ; i<=n; i++){
+        sum = n1 + n2;
+        n1 = n2;
+        n2 = sum;
+    } return n2;
 }
 
-console.log("Fibonacci(5): " + fibonacci(5));
+
+console.log(test(7));                  // 13
+
+//Recursive Approach
+
+function test(n){
+    if(n<=1) return n;
+    return test(n-1) + test(n-2);
+}
+console.log(test(10));
+
 
 //Factorial of The Number 
 

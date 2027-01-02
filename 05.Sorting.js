@@ -55,9 +55,9 @@ function Inseration(arr){
     while( arr[j] >= 0  && arr[j] > key)
     {
       arr[j+1] = arr[j];
-      j--
+      j--                                      // to chec k the previous elements and find the correct position for the key
     }
-    arr[j+1] = key;
+    arr[j+1] = key;                           // Insert the key in the correct position if the while loop condition fails 
   }
   return arr;
 }
